@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
+#game { width: 100vw; height: 100vh; display: block; }
+#overlay-root { position: fixed; top: 0; left: 0; right: 0; pointer-events: none; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif; }
+.hud { color: #0ff; text-shadow: 0 0 6px rgba(0,255,255,0.6); font-weight: 600; }
+.hud .row { display: flex; gap: 16px; align-items: center; padding: 6px 10px; }
+.hud .panel { background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(0, 255, 255, 0.2); border-radius: 8px; padding: 6px 10px; margin: 6px; }
+.minimap { position: fixed; right: 10px; bottom: 10px; width: 220px; height: 220px; background: rgba(0,0,0,0.35); border: 1px solid rgba(0,255,255,0.2); border-radius: 8px; }
+.lobby { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(0,0,0,0.6); color: white; }
+.button { pointer-events: auto; background: #0b748a; border: 0; padding: 10px 16px; border-radius: 6px; color: white; cursor: pointer; }
